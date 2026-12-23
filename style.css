@@ -49,3 +49,5 @@ dialog h2{margin-bottom:12px;padding-right:32px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
 .credito{display:flex;align-items:center;gap:10px}
 .credito img{display:block;border-radius:4px}
+.credito{gap:6px;font-size:.7rem}
+.credito img{height:auto;border-radius:0;opacity:.4}
